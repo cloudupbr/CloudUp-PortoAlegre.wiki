@@ -48,7 +48,7 @@
 	
 **14:20 - 15:00**
 * 	Nana Raythz
-* 	Título da Palestra: Claud para Machine Learning 
+* 	Título da Palestra: Cloud para Machine Learning 
 * 	Descrição da Palestra: A palestra fala sobre como as tecnologias como containers combinada com serviços in cloud pode melhorar o desempenho de modelos de Machine Learning mais utilizados por grandes empresas. 
 * 	Tempo de palestra: 40 minutos
 	
