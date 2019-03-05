@@ -53,7 +53,10 @@
 * 	Tempo de palestra: 40 minutos
 	
 **15:00 - 15:30**
-* 	AGUARDE
+* 	Marcelo Noskoski Batista
+* 	Título da Palestra: Devops - Ferramenta ou cultura?
+* 	Descrição da Palestra: Explicar o que de fato é o devops, explicar o contexto de como o devops pode ser implantado o que ele precisa para ter sucesso dentro das empresas, classificação dos profissionais dentro do devops, classificação dos sitemas de devops, modelos de adoção do devops, o que o devops considera como fluxo de valor, uso de pipeline no devops.
+* 	Tempo de palestra: 30 minutos
 	
 **15:30 - 15:55**
 * 	AGUARDE
