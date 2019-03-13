@@ -16,3 +16,9 @@ A UniRitter é o lugar dos Inquietos, o melhor Centro Universitário da Grande P
 # POX
 Quer uma ferramenta de co-criação criativa e colaborativa que gera resultados em tempo real? Conheça o POX 
 [http://www.getpox.me/](http://www.getpox.me/)
+
+# Neogrid
+Somos especialistas em sincronizar sua empresa à demanda.
+Em manter seu produto sempre disponível para o consumidor, na quantidade adequada e na hora certa.
+Nós somos a Neogrid. Uma empresa de soluções para a gestão automática da cadeia de suprimentos (Supply Chain Management).
+[https://www.neogrid.com/br](https://www.neogrid.com/br)
