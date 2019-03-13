@@ -29,9 +29,9 @@
 * 	Almoço
 	
 **13:00 - 13:30**
-* 	Gabriel Molter
-* 	Título da Palestra: CI e CD com Azure DevOps
-* 	Descrição da Palestra: Azure Devops, antigo VSTS,  é uma poderosa ferramenta para toda gestão do ciclo de desenvolvimento de uma aplicação, nessa palestra será abordada as principais funcionalidades para Integração Contínua e Deploy Contínuo. Abordagem prática utilizando exemplos em várias linguagens e múltiplas nuvens.
+* 	Mateus Aubin
+* 	Título da Palestra: AWS Redshift Primer
+* 	Descrição da Palestra: ...ou como um Data Warehouse pode complementar sua estratégia de dados e trazer impacto no seu negócio através de analytics (sem te levar a falência).
 * 	Tempo de palestra: 30 minutos
 	
 **13:30 - 14:00**
@@ -59,7 +59,10 @@
 * 	Tempo de palestra: 30 minutos
 	
 **15:30 - 15:55**
-* 	AGUARDE
+* 	Gabriel Molter
+* 	Título da Palestra: CI e CD com Azure DevOps
+* 	Descrição da Palestra: Azure Devops, antigo VSTS,  é uma poderosa ferramenta para toda gestão do ciclo de desenvolvimento de uma aplicação, nessa palestra será abordada as principais funcionalidades para Integração Contínua e Deploy Contínuo. Abordagem prática utilizando exemplos em várias linguagens e múltiplas nuvens.
+* 	Tempo de palestra: ~30 minutos
 	
 **15:55 - 16:00**
 * 	Encerramento
